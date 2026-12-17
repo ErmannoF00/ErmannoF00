@@ -14,7 +14,7 @@
 
 <hr/>
 
-🎓 **Master's Student** in Electrical Engineering, Information Technology, and Computer Science at **RWTH Aachen University**.  
+🎓 **Master's Student** in Electrical Engineering, Information Technology and Computer Engineering at **RWTH Aachen University**.  
 🔬 **Research Intern** at [imec](https://www.imec-int.com/en/).  
 👨‍💻 **Former Software Engineer Intern** at [Prophesee](https://www.prophesee.ai/).  
 👨‍💻 **Former Student Assistant** at [Forschungszentrum Jülich PGI-14](https://www.fz-juelich.de/en/pgi/pgi-14).  
@@ -23,7 +23,7 @@
 
 ---
 
-### **🔬 Research Focus**
+### **Research Focus**
 - Currently researching **neural processing unit (NPU) architectures** at imec, focusing on **digital RTL, hardware–software co-design, and architectural/full-system simulation** for efficient AI inference.
 - Previously worked on machine-learning-based **dynamic vision sensor (DVS) characterization** and sensor-simulation workflows at Prophesee.
 - Explored **state-space model** implementations in **analog neuromorphic hardware**, using circuit-level simulation and ML co-simulation at Forschungszentrum Jülich.
@@ -31,7 +31,7 @@
 
 ---
 
-### **⚡ Key Areas of Interest**
+### **Key Areas of Interest**
 - Neuromorphic Hardware & Architectures  
 - AI & Neuro-inspired Algorithms  
 - Bioelectronics, Neuroscience & Brain–Computer Interfaces
